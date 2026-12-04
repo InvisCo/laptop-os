@@ -28,7 +28,7 @@ concurrency:
 jobs:
   sync:
     name: Keep main up-to-date with stable
-    uses: projectbluefin/actions/.github/workflows/reusable-sync-branches.yml@84098794cbdad50481b882d10769899f7986ee97 # v1
+    uses: projectbluefin/actions/.github/workflows/reusable-sync-branches.yml@c2fbf14d383ff29cf59df824255956cb72279a15 # v1
     permissions:
       contents: write
     with:
