@@ -41,7 +41,7 @@ ARG ESCPR_CFLAGS="-Wno-error=implicit-function-declaration -Wno-error=implicit-i
 
 # OCI context images - imported below and pinned directly in their FROM lines.
 # The base image is pinned in the FROM line below and updated by Renovate.
-FROM ghcr.io/ublue-os/brew:latest@sha256:ccd8c4343f741d40c62e98e50e5fdddb4fe6bd11b63278e26d7dd71f141036aa AS brew
+FROM ghcr.io/ublue-os/brew:latest@sha256:24e334c634da33caac0b4e740780477195a1ef23651810edd89e3da3a519cd75 AS brew
 
 # Context stage - combine local and imported OCI container resources
 FROM scratch AS ctx
