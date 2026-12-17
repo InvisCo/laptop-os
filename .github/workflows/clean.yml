@@ -21,7 +21,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Cleanup old images
-        uses: projectbluefin/actions/bootc-build/ghcr-cleanup@10e1521c9e3d686a6ca828aba4651b1918f6e645 # v1
+        uses: projectbluefin/actions/bootc-build/ghcr-cleanup@68dfa3f701297fdfbdacbec0250a24ba3d95ccbb # v1
         with:
           # IMPORTANT: Update this to match your image name from Containerfile (# Name: comment)
           # This should match the "# Name: your-repo-name" comment in your Containerfile
