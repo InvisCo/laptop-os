@@ -36,7 +36,7 @@
 
 # Base Image - Bluefin stable (F44, GNOME, kernel/akmods/udev/ujust/uupd baked in)
 # Renovate will keep the digest pin up to date.
-ARG BASE_IMAGE="ghcr.io/ublue-os/bluefin:stable@sha256:76865ba9445f1fc5e9c6758a3a2ce679c1a5a9e9863bf97ef6db006367dfc2c7"
+ARG BASE_IMAGE="ghcr.io/ublue-os/bluefin:stable@sha256:48edb7654b72b370d5d4d9e50e965903a0958539015083538076b196bb82fb99"
 ARG ESCPR_CFLAGS="-Wno-error=implicit-function-declaration -Wno-error=implicit-int -Wno-implicit-function-declaration"
 
 # OCI context images - imported below and pinned directly in their FROM lines.
